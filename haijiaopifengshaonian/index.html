@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角披风少年真实妈妈_海边披风亲子纪实_海岸线人文观察</title>
+<meta name="description" content="海角披风少年真实妈妈主题官网，记录海岸线亲子纪实影像、披风少年成长故事与妈妈的真实陪伴，呈现海角生活与家庭温情。">
+<meta name="keywords" content="海角披风少年真实妈妈,海角亲子纪实,海岸线披风少年,海边妈妈故事">
+<meta name="author" content="海角披风少年真实妈妈">
+<meta property="og:title" content="海角披风少年真实妈妈_海边披风亲子纪实">
+<meta property="og:description" content="记录海角披风少年与真实妈妈的海岸日常，亲子纪实影像与成长笔记。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d5b6e;
+  --brand-deep:#0f3c49;
+  --accent:#e2703a;
+  --accent-soft:#f6b48f;
+  --ink:#1b2a31;
+  --ink-soft:#4b616b;
+  --line:#d6e2e6;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --shadow:0 8px 26px rgba(15,60,73,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+.container{width:min(1160px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{
+  font-size:1.25rem;font-weight:800;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.02em;
+}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;line-height:1;
+}
+.nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;}
+.nav a{font-weight:600;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+.nav a:hover,.nav a:focus{color:var(--brand-deep);border-color:var(--accent);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(120deg,rgba(15,60,73,.90),rgba(29,91,110,.72)),url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:5rem 0 4.5rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);margin-bottom:.9rem;}
+.hero .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;background:rgba(255,255,255,.16);padding:.3rem .8rem;border-radius:99px;margin-bottom:1rem;}
+.hero p{color:#e4eff2;font-size:1.02rem;max-width:38rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-block;border-radius:99px;padding:.65rem 1.5rem;font-weight:700;
+  cursor:pointer;border:none;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(226,112,58,.36);}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);background:#d05f2c;color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.26);color:#fff;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{font-size:.82rem;color:#dbe8ec;padding:.6rem .9rem;background:rgba(15,60,73,.6);}
+
+/* section */
+.section{padding:4rem 0;}
+.section-alt{background:#fff;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:.12em;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-deep);}
+.section-head p{color:var(--ink-soft);}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem;}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 16px 34px rgba(15,60,73,.16);border-color:var(--accent-soft);}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:.5rem;}
+.card p{font-size:.94rem;color:var(--ink-soft);margin-bottom:.8rem;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:#e6f1f4;border-radius:99px;padding:.18rem .65rem;margin:0 .3rem .4rem 0;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.84rem;color:var(--ink-soft);}
+.icon-btn{
+  background:#f0f6f7;border:1px solid var(--line);border-radius:99px;padding:.3rem .7rem;
+  cursor:pointer;font-size:.82rem;color:var(--ink-soft);transition:background .2s,color .2s,border-color .2s;
+  font-family:inherit;
+}
+.icon-btn:hover,.icon-btn:focus{background:#e2eef1;color:var(--brand-deep);}
+.icon-btn.active{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.6rem .9rem;border-radius:99px;border:1px solid var(--line);
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fff;
+}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:99px;padding:.4rem .95rem;cursor:pointer;
+  font-size:.86rem;font-weight:600;color:var(--ink-soft);transition:.2s;font-family:inherit;
+}
+.chip:hover,.chip:focus{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-tip{color:var(--ink-soft);font-size:.94rem;padding:.6rem 0;}
+
+/* story / editorial */
+.editorial{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.editorial figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.editorial figure img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.editorial ul{padding-left:1.1rem;color:var(--ink-soft);}
+.editorial li{margin-bottom:.5rem;}
+
+/* numbers */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;box-shadow:var(--shadow);}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);}
+.stat span{font-size:.86rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);line-height:1;}
+.faq-item.open .faq-q::after{content:"–";}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);font-size:.95rem;}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.1rem 1rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.4rem;display:flex;flex-wrap:wrap;
+  gap:1.4rem;align-items:center;justify-content:space-between;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.25rem,2.4vw,1.7rem);margin-bottom:.4rem;}
+.cta-band p{color:#d9e9ee;margin:0;max-width:34rem;}
+
+/* footer */
+.site-footer{background:#0f3c49;color:#c9dde3;padding:3rem 0 1.6rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#a9c8d2;}
+.site-footer a:hover,.site-footer a:focus{color:var(--accent-soft);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#8fb0ba;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:99px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--accent);color:#fff;border:none;font-size:1.1rem;cursor:pointer;z-index:80;
+  box-shadow:0 8px 20px rgba(226,112,58,.42);opacity:0;pointer-events:none;transition:.3s;
+}
+.backtop.show{opacity:1;pointer-events:auto;}
+.backtop:hover,.backtop:focus{background:#d05f2c;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .nav-toggle{display:inline-block;}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow);}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:0;padding:.4rem 6vw;}
+  .nav li{border-bottom:1px solid var(--line);}
+  .nav li:last-child{border-bottom:none;}
+  .nav a{display:block;padding:.8rem 0;}
+  .hero{padding:3.2rem 0 3rem;}
+  .section{padding:2.8rem 0;}
+  .grid-2,.grid-3{grid-template-columns:1fr;}
+  .editorial{grid-template-columns:1fr;gap:1.4rem;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{padding:1.6rem;}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>海角披风少年真实妈妈</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">纪实故事</a></li>
+        <li><a href="#gallery">影像记录</a></li>
+        <li><a href="#life">海角生活</a></li>
+        <li><a href="#notes">妈妈手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系参与</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">海岸线亲子纪实</span>
+      <h1>海角披风少年真实妈妈：在风口处长大的孩子与一直站在身后的母亲</h1>
+      <p>海风常年吹过的礁石海角上，少年把披风系在肩头，沿着潮线奔跑；妈妈背着相机和水壶，始终在十几步之外安静跟随。这里记录的是海角披风少年真实妈妈主题下的长期影像、成长观察与海岸家庭日常，是关于陪伴、边界与勇气的完整叙事。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#gallery">查看影像记录</a>
+        <a class="btn btn-ghost" href="#story">读纪实故事</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=1000&q=70" alt="海角礁石岸边，披风少年在风中行走，妈妈在后方跟拍的亲子纪实画面" loading="eager">
+      <figcaption>海角东段礁石滩，清晨六点四十，母子二人的日常徒步记录。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="story">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">纪实故事</div>
+      <h2>披风不是装备，是海角少年与妈妈之间的一份约定</h2>
+      <p>海角披风少年真实妈妈的故事，从一件旧床单改成的披风开始。它被剪裁、缝边、染色，最后成了孩子面对海风时的心理盔甲。</p>
+    </div>
+    <div class="editorial">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="海边灯塔与礁石构成的海角背景，是披风少年日常活动的海岸线场景" loading="lazy">
+      </figure>
+      <div>
+        <p>三年前，这位妈妈第一次带儿子来海角看日出。孩子在礁石之间摔了一跤，膝盖擦破皮，却咬着牙不肯回头。那天之后，她们定下一个约定：每次出门，孩子带披风，妈妈带相机；孩子负责走完潮线，妈妈负责记录过程。这份约定没有写在纸上，却成为整个海角披风少年真实妈妈影像系列的起点。</p>
+        <p>经过长时间观察，她们把海角活动分成三类，既能锻炼孩子的判断力，也让妈妈的镜头不至于打扰当下的专注：</p>
+        <ul>
+          <li><strong>潮汐课：</strong>看潮表、认涨退、学会在礁石湿滑处落脚。</li>
+          <li><strong>风向课：</strong>通过披风的摆动判断风力和来向，理解海风的变化。</li>
+          <li><strong>镜头课：</strong>由孩子参与选择拍摄点，妈妈只做技术执行。</li>
+        </ul>
+        <p>海角披风少年的成长并不依赖冒险，而是来自一次次可重复的日常训练。真实妈妈的角色也不是围观者，而是把安全边界划清的人。她在岸边插上小旗，标记出可活动的范围；她会在风大时提前收队，也会在孩子想继续前进时，耐心说出自己的判断。</p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>3 年</strong><span>持续追踪记录</span></div>
+      <div class="stat"><strong>148 次</strong><span>海角出行</span></div>
+      <div class="stat"><strong>12 组</strong><span>主题影像</span></div>
+      <div class="stat"><strong>9 位</strong><span>参与家庭</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">影像记录</div>
+      <h2>海角披风少年真实妈妈影像档案</h2>
+      <p>以下内容可按标签筛选，也可使用搜索框输入关键词，如“礁石”“披风”“日出”等，即时查看相关记录。</p>
+    </div>
+
+    <div class="filter-bar" role="search" aria-label="影像筛选">
+      <input type="search" id="searchInput" placeholder="搜索影像记录，例如：披风、母子、潮汐" aria-label="搜索影像记录">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="披风">披风</button>
+      <button class="chip" data-filter="母子">母子</button>
+      <button class="chip" data-filter="潮汐">潮汐</button>
+      <button class="chip" data-filter="礁石">礁石</button>
+    </div>
+
+    <div class="grid grid-3" id="galleryGrid">
+      <article class="card" data-tags="披风 母子 礁石">
+        <img src="https://images.unsplash.com/photo-1476673160081-cf065607f449?auto=format&fit=crop&w=700&q=70" alt="披风少年站在海角礁石上迎着海风，妈妈在侧后方手持相机记录" loading="lazy">
+        <div class="card-body">
+          <div><span class="tag">披风</span><span class="tag">母子</span></div>
+          <h3>风口处的第一道剪影</h3>
+          <p>清晨海风最强的时候，孩子把披风展开，妈妈用连拍记录下披风与海浪同频的一刻。这张照片后来成为整个系列的封面。</p>
+          <div class="card-foot">
+            <span>2026 年 11 月 · 12 次点赞</span>
+            <button class="icon-btn like-btn" type="button">♡ 点赞</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="潮汐 礁石 母子">
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=70" alt="退潮后的海角滩涂，母子二人走过湿润礁石查看潮汐痕迹" loading="lazy">
+        <div class="card-body">
+          <div><span class="tag">潮汐</span><span class="tag">礁石</span></div>
+          <h3>退潮之后的滩涂课</h3>
+          <p>妈妈带着孩子沿潮线拾取贝壳，同时讲解潮汐表上的数据。海角披风少年的观察力，就是在这样的低处慢慢长起来的。</p>
+          <div class="card-foot">
+            <span>2026 年 10 月 · 9 次点赞</span>
+            <button class="icon-btn like-btn" type="button">♡ 点赞</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="披风 母子">
+        <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=700&q=70" alt="妈妈与披风少年并肩走在海边栈道，成为海角生活方式的日常写照" loading="lazy">
+        <div class="card-body">
+          <div><span class="tag">披风</span><span class="tag">母子</span></div>
+          <h3>栈道上的并肩时刻</h3>
+          <p>不下礁石的日子，她们会走一段海边栈道。妈妈提到，真实妈不是替孩子挡下所有风，而是教他认识风从哪个方向来。</p>
+          <div class="card-foot">
+            <span>2026 年 9 月 · 15 次点赞</span>
+            <button class="icon-btn like-btn" type="button">♡ 点赞</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="礁石 潮汐">
+        <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=700&q=70" alt="海角岩石岸边浪花翻涌，是披风少年训练判断浪势的天然场地" loading="lazy">
+        <div class="card-body">
+          <div><span class="tag">礁石</span><span class="tag">潮汐</span></div>
+          <h3>浪花边缘的安全边界</h3>
+          <p>妈妈在礁石上插下小旗，划定安全范围。孩子需要在这个范围内完成路线，既保留探索感，也让大人放心。</p>
+          <div class="card-foot">
+            <span>2026 年 8 月 · 11 次点赞</span>
+            <button class="icon-btn like-btn" type="button">♡ 点赞</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="披风 礁石">
+        <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=700&q=70" alt="黄昏时分的海角剪影，披风少年站姿挺拔，背景是落日与海面" loading="lazy">
+        <div class="card-body">
+          <div><span class="tag">披风</span><span class="tag">礁石</span></div>
+          <h3>黄昏收队前的最后一帧</h3>
+          <p>每次海角活动结束前，妈妈都会留出三分钟拍一张收队照。披风少年真实妈妈的记录里，这属于固定仪式。</p>
+          <div class="card-foot">
+            <span>2026 年 7 月 · 8 次点赞</span>
+            <button class="icon-btn like-btn" type="button">♡ 点赞</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="母子 潮汐">
+        <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=700&q=70" alt="清晨海滩上，妈妈蹲身整理孩子的披风，体现真实妈妈陪伴细节" loading="lazy">
+        <div class="card-body">
+          <div><span class="tag">母子</span><span class="tag">潮汐</span></div>
+          <h3>系紧披风的那双手</h3>
+          <p>出发前，妈妈习惯蹲下来替孩子把披风带系紧，检查水壶和鞋带。她说，真实妈就是把细节做到看不见。</p>
+          <div class="card-foot">
+            <span>2026 年 6 月 · 13 次点赞</span>
+            <button class="icon-btn like-btn" type="button">♡ 点赞</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip" hidden>暂时没有匹配的记录，试试其他关键词，例如“披风”或“潮汐”。</p>
+  </div>
+</section>
+
+<section class="section" id="life">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">海角生活</div>
+      <h2>海角披风少年真实妈妈理念下的家庭节奏</h2>
+      <p>海岸家庭的生活方式，不是把城市节奏搬到海边，而是学会跟随潮汐和季节安排日常。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1520454974749-611b7248ffdb?auto=format&fit=crop&w=800&q=70" alt="海边家庭日常：妈妈与孩子在潮间带捡拾贝壳，记录海角生活" loading="lazy">
+        <div class="card-body">
+          <h3>潮汐日历与家庭作息</h3>
+          <p>她们把潮汐表贴在门后，每天出门前看一眼。涨潮时间决定散步路线，退潮时间决定采集与观察计划。海角披风少年的作息因此比同龄人多了几分规律，也懂得何时该停下脚步。真实妈妈会提醒孩子：潮水不等人，安全永远排在探索前面。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1502933691298-84fc14542831?auto=format&fit=crop&w=800&q=70" alt="海角附近的小屋与晾晒的披风，呈现海岸亲子家庭的居住日常" loading="lazy">
+        <div class="card-body">
+          <h3>披风晾晒与修补时间</h3>
+          <p>每次回家，披风要先用清水冲洗盐分，再挂在海风里阴干。孩子会参与缝补磨损的边角，妈妈负责配色。一件披风从旧床单变成抗风外套，这个过程让孩子理解物件的价值，也让海角纪念成为可触摸的家庭传统。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=70" alt="妈妈在海边教孩子辨认真实的风向变化，海角亲子教育场景" loading="lazy">
+        <div class="card-body">
+          <h3>关于“真实”的家庭讨论</h3>
+          <p>孩子曾问，为什么别人叫他披风少年，而妈妈只叫他的名字。妈妈回答：海角披风少年是别人看到的样子，真实妈妈是我对自己的要求。这个回答被记录下来，成为系列影像里最常被引用的一段对话。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1485470733090-0aae1788d5af?auto=format&fit=crop&w=800&q=70" alt="夕阳下的海角公园小径，家长与孩子慢跑，呈现海边生活方式" loading="lazy">
+        <div class="card-body">
+          <h3>慢跑路线与季节风景</h3>
+          <p>海角公园的小径全长约两公里，她们按季节更换路线。春天看礁石缝里的新绿，秋天听风声穿过防护林。海角披风少年真实妈妈的记录不只拍孩子，也拍海角本身的变化，让影像成为家庭与海岸共同的时间刻度。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="notes">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">妈妈手记</div>
+      <h2>一位真实妈妈的拍摄笔记与成长观察</h2>
+      <p>以下手记来自长期记录者本人，内容围绕海角披风少年真实妈妈主题的拍摄方法、育儿思考与海岸经验。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <div class="card-body">
+          <h3>手记一：先看清，再按下快门</h3>
+          <p>刚开始拍摄时，我总想补上好看的姿势，后来发现孩子最有力量的状态出现在他没看镜头的时候。于是我把相机换成更安静的快门，退到礁石后面，等他专注。海角披风少年真实妈妈的画面之所以可信，是因为拍摄者先放下了控制欲。</p>
+          <div><span class="tag">拍摄方法</span><span class="tag">母子</span></div>
+          <div class="card-foot">
+            <span>作者：真实妈妈 · 2026/10/18</span>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>手记二：把风险讲清楚，而不是吓回去</h3>
+          <p>海浪会打滑，礁石锋利，我从不回避这些事实。我会告诉孩子哪里不能踩、为什么不能踩，再让他自己判断路线。海角披风少年真实妈妈的“真实”，就是承认大人也会害怕，同时把方法教给孩子，让勇气有落点。</p>
+          <div><span class="tag">安全边界</span><span class="tag">礁石</span></div>
+          <div class="card-foot">
+            <span>作者：真实妈妈 · 2026/11/02</span>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>手记三：披风也要学会收起来</h3>
+          <p>我很在意孩子能不能在需要时脱下披风。披风代表勇气，但不必每刻都披着。回家后一起清洗、折好、放进柜子，是告诉他：勇敢可以收放自如。这个细节，比起海边照片更能说明我们家的教育方式。</p>
+          <div><span class="tag">家庭传统</span><span class="tag">披风</span></div>
+          <div class="card-foot">
+            <span>作者：真实妈妈 · 2026/11/21</span>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>手记四：海角是共同的记忆容器</h3>
+          <p>这几年不断有家庭加入我们的清晨拍摄，大家互相提醒潮汐变化，也交换海边经验。海角披风少年真实妈妈从一个家庭故事，慢慢成了一个小小的海岸社群，这让我更确定，记录本身就是一种陪伴。</p>
+          <div><span class="tag">社群</span><span class="tag">潮汐</span></div>
+          <div class="card-foot">
+            <span>作者：真实妈妈 · 2026/12/03</span>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">常见问答</div>
+      <h2>关于海角披风少年真实妈妈的常见提问</h2>
+      <p>点击问题即可展开查看详细回答，内容涵盖参与方式、海边安全、拍摄原则与家庭分工。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button">海角披风少年真实妈妈是一次性活动还是长期项目？</button>
+        <div class="faq-a"><p>这是一个持续进行的海岸亲子纪实项目。从第一件手工披风开始，记录已跨越三年，内容包含潮汐课、礁石路线、妈妈手记和家庭社群活动，长期保持更新与回访。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">没有海边生活经验，普通家庭可以参与吗？</button>
+        <div class="faq-a"><p>可以。项目更看重家长的安全意识与陪伴意愿，而非户外经验。参与前会提供潮汐表解读、礁石注意事项和披风穿戴说明，并建议先在栈道等平缓区域熟悉环境。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">拍摄时如何保证不打扰孩子？</button>
+        <div class="faq-a"><p>我们坚持远距离、低干扰的记录方式：不设计动作、不喊口令、不追拍。妈妈或家长站定一个位置，用长焦或固定机位记录自然状态，让孩子专注在自己的行走与观察里。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">海角披风少年的披风有什么具体功能？</button>
+        <div class="faq-a"><p>披风主要起挡风、遮阳与心理提示作用。手工披风通常会加宽下摆、加固领口，方便孩子自己穿脱。更重要的一点是，披风是出门的信号，穿上它意味着准备进入海角的观察状态。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">真实妈妈这个称呼有什么特别含义？</button>
+        <div class="faq-a"><p>它强调记录者不是旁观的工作人员，而是每天都在场的家长本人。真实妈妈意味着会担心、会犹豫、也会及时纠正决定，这种不完美但持续在场的陪伴，正是项目想要传达的核心。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="contact">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>加入海角亲子纪实计划</h2>
+        <p>如果你也愿意和孩子一起记录海岸日常，欢迎复制本页链接分享给身边的家庭，或发邮件告诉我们你的出发地与时间安排。</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:.8rem;">
+        <button class="btn btn-primary" type="button" id="copyBtn">复制本页链接</button>
+        <a class="btn btn-ghost" href="mailto:hello@haijiao-family.example">邮件联系</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>海角披风少年真实妈妈</h3>
+        <p style="color:#a9c8d2;font-size:.92rem;">海岸线亲子纪实平台，长期记录海角披风少年与真实妈妈的家庭日常，分享潮汐知识、礁石安全与真实陪伴经验。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#story">纪实故事</a></li>
+          <li><a href="#gallery">影像记录</a></li>
+          <li><a href="#life">海角生活</a></li>
+          <li><a href="#notes">妈妈手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#gallery">海角披风少年影像</a></li>
+          <li><a href="#notes">真实妈妈拍摄笔记</a></li>
+          <li><a href="#faq">海岸亲子安全问答</a></li>
+          <li><a href="#contact">家庭参与方式</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角披风少年真实妈妈 · 海岸线亲子纪实项目</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海角披风少年真实妈妈",
+  "url":"https://haijiao-pifeng.example/",
+  "description":"海角披风少年真实妈妈主题官网，记录海岸线亲子纪实影像、披风少年成长故事与妈妈的真实陪伴。",
+  "inLanguage":"zh-CN",
+  "about":"海岸亲子纪实与家庭陪伴",
+  "publisher":{
+    "@type":"Organization",
+    "name":"海角披风少年真实妈妈"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid=document.getElementById('galleryGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('searchInput');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'')+' '+card.textContent.toLowerCase();
+      var matchTag=currentFilter==='all'||(card.getAttribute('data-tags')||'').indexOf(currentFilter)>-1;
+      var matchQuery=!q||tags.indexOf(q)>-1;
+      var show=matchTag&&matchQuery;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      var label=btn.parentNode.querySelector('span');
+      var m=label.textContent.match(/(\d+)\s*次点赞/);
+      if(m){
+        var n=parseInt(m[1],10);
+        n=active?n+1:Math.max(0,n-1);
+        label.textContent=label.textContent.replace(/\d+\s*次点赞/,n+' 次点赞');
+      }
+      btn.textContent=active?'♥ 已赞':'♡ 点赞';
+      showToast(active?'已点赞这条海角影像':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.textContent=active?'★ 已收藏':'☆ 收藏';
+      showToast(active?'已收藏这篇妈妈手记':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var willOpen=!item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');});
+      if(willOpen)item.classList.add('open');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给其他家庭');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，可分享给其他家庭');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var backtop=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){backtop.classList.add('show');}else{backtop.classList.remove('show');}
+  },{passive:true});
+  backtop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
